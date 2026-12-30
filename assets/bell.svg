@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" aria-labelledby="title" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">Service bell</title>
+  <g stroke="#482832" stroke-width="4">
+    <path d="M40 14V30" stroke-width="8"/>
+    <rect x="30" y="10" width="20" height="9" rx="4.5" fill="#ff7452"/>
+    <path d="M7 56Q12 53 12 47C16 14 64 14 68 47Q68 53 73 56V60H7Z" fill="#ffb62d"/>
+    <path d="M42 28Q62 30 63 49H53Q57 37 42 28" fill="#ef7f24" stroke="none"/>
+    <path d="M21 44Q22 37 32 33" stroke="#fff2a4" stroke-width="6"/>
+    <path d="M12 52H68" stroke-width="3.5"/>
+    <rect x="5" y="58" width="70" height="12" rx="5" fill="#06b7b1"/>
+    <path d="M14 63H35" stroke="#baffda" stroke-width="3"/>
+    <path d="M12 13L19 21M5 28L12 30M68 13L61 21M75 28L68 30" stroke="#ff6240" stroke-width="5"/>
+  </g>
+</svg>
