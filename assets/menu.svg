@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80" height="80" viewBox="0 0 80 80" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">Menu</title>
+  <desc id="desc">A golden sesame bun on a cheeseburger.</desc>
+
+<g stroke="#482832" stroke-width="4">
+<path d="M8 50V58Q8 69 22 69H58Q72 69 72 56V50Z" fill="#ff9a28"/>
+<path d="M8 55Q-2 43 11 36H69Q81 45 69 55Q60 58 52 55Q43 59 34 55Q26 59 18 55Z" fill="#954127"/>
+<path d="M6 37L16 46L35 45L50 55L62 45L74 37Z" fill="#ffcc27"/>
+<path d="M10 30Q-4 41 11 42Q16 36 24 43Q33 49 40 41Q47 37 52 42Q57 46 63 41Q80 43 72 32Z" fill="#81d439"/>
+<path d="M6 30C6 1 73 1 74 30Q74 35 68 35H12Q6 35 6 30Z" fill="#ffb238"/>
+<path d="M15 25Q20 17 29 16M41 18l3 2M57 22l3 3M29 25l3 -2" fill="none" stroke="#fff4ae"/>
+</g></svg>

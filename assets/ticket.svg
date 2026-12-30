@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80" height="80" viewBox="0 0 80 80" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">Ticket</title>
+  <desc id="desc">A completed order on a kitchen ticket.</desc>
+
+<g stroke="#4c2b36" stroke-width="4" transform="rotate(8 40 40)">
+<path d="M14 11H66V71L57 65L49 71L40 65L31 71L23 65L14 71Z" fill="#fff0c8"/>
+<rect x="9" y="6" width="62" height="12" rx="5" fill="#fd5841"/>
+<path d="M20 12H43" stroke="#ffa472" stroke-width="3"/>
+<path d="M24 27H42M51 27H55M24 36H38M48 36H55M24 45H34M24 55H36" stroke="#185875"/>
+</g>
+<circle cx="56" cy="54" r="19" fill="#04bba9" stroke="#143651" stroke-width="4"/>
+<path d="M47 54L54 61L66 46" stroke="#fff6da" stroke-width="6" fill="none"/></svg>

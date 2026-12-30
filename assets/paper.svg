@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="62" viewBox="0 0 1200 62" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title"></title>
+  <desc id="desc">A checkerboard paper strip ends at a pink scallop shell.</desc>
+<defs><pattern id="tile" width="32" height="32" patternUnits="userSpaceOnUse" y="16"><path fill="#ff7254" d="M0 0H16V16H0ZM16 16H32V32H16Z"/></pattern></defs>
+<path d="M0 16H532V48H0ZM668 16H1200V48H668Z" fill="url(#tile)" opacity=".64"/>
+<g transform="translate(600 31)" stroke="#7d3541" stroke-width="3.8" fill="#ff9473">
+<path d="M-11 16L-16 25H16L12 16"/>
+<path d="M-7 19C-47 -1 -32 -13 -26 -12Q-27 -24 -11 -21Q0 -34 11 -21Q27 -24 26 -12C34 -13 46 0 7 19Z"/>
+<path d="M0 11V-15M-6 10L-13 -10M6 10L13 -10" stroke="#fff1ae"/>
+</g>
+<path d="M544 32Q554 32 556 19Q558 32 568 32Q558 32 556 45Q554 32 544 32ZM632 32Q642 32 644 19Q646 32 656 32Q646 32 644 45Q642 32 632 32" fill="#ffb439"/></svg>
