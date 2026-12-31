@@ -10,7 +10,11 @@
 
 **[你到底想干啥？](https://github.com/shijinkun/what-are-you-trying-to-do-skill)**　每次只追问一个关键问题，帮你把「帮我分析一下」说成有明确目标和完成标准的请求。
 
-### <img src="./assets/ticket.svg" width="28" height="28" align="absmiddle" alt=""> 取餐小票 · 已合并的修复
+### <img src="./assets/ticket.svg" width="28" height="28" align="absmiddle" alt=""> 取餐小票 · 已采纳的修复
+
+**MiniSkydive**　[#314](https://github.com/MiG-NJU/MiniSkydive/pull/314) 将音频统一转换为 16 kHz，避免 faster-whisper 误判时长。[#315](https://github.com/MiG-NJU/MiniSkydive/pull/315) 修复了 Windows 上切换模型时其他设置被重置的问题。
+
+**[Freefall v0.6.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0)**　语音服务不可用时，优先选择支持目标语言的本地模型。追问 Guide 时，保留上次长回答的最后一步和控件名称。我是[发布提交的共同作者](https://github.com/walidboulanouar/freefall/commit/fa158a33c32015ba89e0bc81e23e38678ca09824)。
 
 **[ChemPy #262](https://github.com/bjodah/chempy/pull/262)**　化学式里的 `theta-Al2O3(s)` 现在能正确显示为 θ-Al₂O₃(s)，`beta` 和 `zeta` 也一起修好了。
 
@@ -20,10 +24,17 @@
 
 ### <img src="./assets/bell.svg" width="28" height="28" align="absmiddle" alt=""> 出餐进度 · PR 状态
 
-截至 2026 年 12 月 30 日，共 [10 条公开 PR](https://github.com/search?q=author%3Ashijinkun+is%3Apr+is%3Apublic&type=pullrequests)，其中 [3 条已合并](https://github.com/search?q=author%3Ashijinkun+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests)，[7 条仍开放](https://github.com/search?q=author%3Ashijinkun+is%3Apr+is%3Apublic+is%3Aopen&type=pullrequests)。
+截至 2026 年 12 月 31 日，共 [10 条公开 PR](https://github.com/search?q=author%3Ashijinkun+is%3Apr+is%3Apublic&type=pullrequests)，其中 [5 条已合并](https://github.com/search?q=author%3Ashijinkun+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests)，[5 条仍开放](https://github.com/search?q=author%3Ashijinkun+is%3Apr+is%3Apublic+is%3Aopen&type=pullrequests)。
 
 <details>
-<summary><strong>查看 7 条开放中的 PR</strong>　1 条检查通过，6 条等待上游批准运行测试</summary>
+<summary><strong>查看 5 条开放的 PR</strong>　2 条修复已发布，1 条等待审阅，2 条等待批准运行测试</summary>
+
+#### 修复已发布，原 PR 仍开放
+
+Freefall 已将两项改动移植到主分支，并在 [v0.6.0 的贡献者名单](https://github.com/walidboulanouar/freefall/blob/fa158a33c32015ba89e0bc81e23e38678ca09824/docs/release-notes/v0.6.0.md#L69)中列出我的账号。两条原 PR 与当前主分支有冲突。
+
+- [Freefall #3645](https://github.com/walidboulanouar/freefall/pull/3645)　按语言选择备用语音模型。
+- [Freefall #3646](https://github.com/walidboulanouar/freefall/pull/3646)　保留 Guide 追问所需的上下文。
 
 #### 检查通过，等待审阅
 
@@ -31,12 +42,6 @@
 
 #### 等待上游批准运行测试
 
-- **Freefall**　两条均通过材料检查，等待人工审阅及 CI、CodeQL 运行许可。
-  - [#3645](https://github.com/walidboulanouar/freefall/pull/3645)　语音服务不可用时，优先选择支持目标语言的本地模型。
-  - [#3646](https://github.com/walidboulanouar/freefall/pull/3646)　追问时保留上次长回答的最后一步和指向的控件名称。
-- **MiniSkydive**
-  - [#314](https://github.com/MiG-NJU/MiniSkydive/pull/314)　把送入 faster-whisper 的音频统一到 16 kHz，避免识别时长失真。
-  - [#315](https://github.com/MiG-NJU/MiniSkydive/pull/315)　在 Windows 上切换模型时，保留其他未改动的设置。
 - [OpenSkydive #780](https://github.com/Anil-matcha/open-skydive/pull/780)　为 Windows 和 Linux 任务窗口加入简体和繁体中文。已有一位社区审阅者赞同。
 - [unyt #728](https://github.com/yt-project/unyt/pull/728)　修复仅横坐标带单位时梯形积分报错的问题。已通过 pre-commit 检查。
 
